@@ -49,8 +49,7 @@ The original notebook uses Python 3.9.13. Minor compatibility changes may be req
 
 ## Repository Contents
 
-- [Final_version.ipynb](Final_version.ipynb): Simulation, experimental results, and visualizations.
-- [Original project report (Persian)](<گزارش پروژه نهایی فالت.pdf>): Detailed methodology and analysis.
+- [Stepwise.ipynb](Stepwise.ipynb): Simulation, experimental results, and visualizations.
 
 ## Author
 
